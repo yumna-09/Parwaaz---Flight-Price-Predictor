@@ -1,10 +1,10 @@
 # ✈️ Parwaaz: Flight Ticket Price Prediction
 
-**Project:** Parwaaz - Flight Ticket Price Prediction
-**Team:** Yumna Kashif (AI-241060), Fatima Ali (AI-241022), Fatima Ashraf (AI-241038)
-**Project Type:** Interactive Machine Learning Web Application
-**Built With:** Python, scikit-learn, Flask, HTML, CSS, JavaScript, Three.js
-**Status:** Completed
+* **Project:** Parwaaz - Flight Ticket Price Prediction
+* **Team:** Yumna Kashif (AI-241060), Fatima Ali (AI-241022), Fatima Ashraf (AI-241038)
+* **Project Type:** Interactive Machine Learning Web Application
+* **Built With:** Python, scikit-learn, Flask, HTML, CSS, JavaScript, Three.js
+* **Status:** Completed
 
 > *Har safar ki sahi qeemat.* A student project that estimates airline ticket prices from the details of a trip and shows how the fare changes as the flight date gets closer.
 
