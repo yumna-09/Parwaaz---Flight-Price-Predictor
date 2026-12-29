@@ -12,7 +12,7 @@
 
 | Resource | Link |
 |---|---|
-| Live Demo | _Add the link after deployment_ |
+| Live Demo | [parwaaz.pythonanywhere.com](https://parwaaz.pythonanywhere.com) |
 | Dataset | [Flight Price Prediction (Kaggle)](https://www.kaggle.com/datasets/shubhambathwal/flight-price-prediction) |
 
 ## Overview
